@@ -1,4 +1,4 @@
-import Row from './Row'
+import Row from './row'
 
 export default function AccoutnDetailsCard({details}){
     return (

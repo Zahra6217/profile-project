@@ -1,4 +1,4 @@
-import Row from './Row'
+import Row from './row'
 export default personalInfoCard({info}){
     return (
         <div className="card infoCard">
@@ -9,9 +9,9 @@ export default personalInfoCard({info}){
                     Object.keys(info).map((label) => (
                         <Row label={label} value={info[label]}></Row>
                     )
+                )
+        </div>
+        </div>
                 ))
-        </div>
-        </div>
-                );
 
 }
