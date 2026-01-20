@@ -1,17 +1,18 @@
-import Row from './row'
-export default personalInfoCard({info}){
-    return (
-        <div className="card infoCard">
-            <h2 className="cardTitle">Personal Information</h2>
+import Row from "./row";
 
-            <div className="rows">
-                (
-                    Object.keys(info).map((label) => (
-                        <Row label={label} value={info[label]}></Row>
-                    )
-                )
-        </div>
-        </div>
-                ))
+export default function PersonalInfoCard({ info }) {
+  return (
+    <div className="card infoCard">
+      <h2 className="cardTitle">Personal Information</h2>
 
+      <div className="rows">
+        {Object.keys(info).map((label) => (
+          <Row
+            label={label}
+            value={info[label]}
+          />
+        ))}
+      </div>
+    </div>
+  );
 }
